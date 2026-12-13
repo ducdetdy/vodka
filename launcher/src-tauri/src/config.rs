@@ -193,6 +193,7 @@ fn default_language() -> String {
 
 pub const SUPPORTED_LANGUAGES: &[&str] = &[
     "auto", "ar", "en", "zh-CN", "zh-TW", "es", "pt-BR", "fr", "de", "ru", "it", "pl", "tr", "ko",
+    "vi",
 ];
 
 pub const SUPPORTED_GAME_LANGUAGES: &[&str] = &[

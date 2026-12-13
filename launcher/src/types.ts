@@ -14,6 +14,7 @@ export type Language =
   | 'pl'
   | 'tr'
   | 'ko'
+  | 'vi'
 export type Tab = 'Play' | 'Setup' | 'Settings' | 'Mods' | 'Runtimes' | 'Console'
 export type ProcessKind = 'play' | 'shaders' | 'profile'
 export type SettingsTab = 'graphics' | 'upscaling' | 'keybinds' | 'game' | 'advanced'
